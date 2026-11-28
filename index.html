@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Water Tracker &amp; Coach: AquaPip — Stay Hydrated with Pip</title>
+  <meta name="description" content="Meet Pip the otter! Playful daily water tracker with 12 drink factors, smart absorption coaching, challenges, and Bored Otter Club rewards.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="v2.css">
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <nav class="topbar-inner" aria-label="Primary">
+      <a class="brand" href="#top">
+        <img src="assets/otter_wave.webp" alt="" width="38" height="38">
+        <span>AquaPip</span>
+      </a>
+      <div class="nav-links">
+        <a href="#phone-stage">Preview</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#club">Otter Club</a>
+        <a href="v1.html">v1</a>
+      </div>
+      <a class="pill-cta" href="https://play.google.com/store/apps/details?id=com.aquapip.hydration" target="_blank" rel="noopener">
+        Get AquaPip
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Full-bleed Pool Banner Hero -->
+    <section class="hero-banner">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero_pool_banner.jpg" aria-hidden="true">
+        <source src="assets/Otter_sipping_water_in_pool_306de2bc_720p.mp4" type="video/mp4">
+      </video>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-banner-inner">
+        <div class="hero-banner-copy">
+          <span class="eyebrow banner-eyebrow">MEET PIP · YOUR HYDRATION COMPANION</span>
+          <h1>Water Tracker<br>&amp; Coach: <span class="banner-brand">AquaPip</span></h1>
+          <p class="subtitle banner-sub">
+            Track water, coffee, tea, matcha, and electrolytes in one tap. Watch Pip react live,
+            protect your streak with Freeze Shields, and master your daily absorption pace.
+          </p>
+          <div class="store-row banner-actions">
+            <a class="store-btn primary" href="https://play.google.com/store/apps/details?id=com.aquapip.hydration" target="_blank" rel="noopener">
+              Download on Google Play
+            </a>
+            <a class="store-btn banner-ghost" href="#phone-stage">
+              iOS Coming Soon
+            </a>
+          </div>
+          <div class="hero-rating banner-rating">
+            <span>★★★★★</span>
+            <span>Personalized Goal · 12 Drinks · Health Connect · EN / TR / DE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phone Mockup Stage with Floating Drink Badges -->
+    <section id="phone-stage" class="stage-section">
+      <div class="stage-wrap">
+        <div class="float-badge b-left-top parallax-float">
+          <strong>Electrolyte 👑</strong>
+          <span>115% hydration · +500 ml</span>
+        </div>
+        <div class="float-badge b-left-bot parallax-float">
+          <strong>Coffee</strong>
+          <span>80% hydration · 150 ml</span>
+        </div>
+        <div class="float-badge b-right-top parallax-float">
+          <strong>Absorption Score</strong>
+          <span>96% · Steady Sips</span>
+        </div>
+        <div class="float-badge b-right-bot parallax-float">
+          <strong>+50 Pearls</strong>
+          <span>Daily goal bonus</span>
+        </div>
+
+        <div class="phone-frame reveal-up">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <div class="phone-top">
+              <span class="phone-chip">Today</span>
+              <span class="phone-pearls">🫧 140 Pearls</span>
+            </div>
+            <div class="phone-total">
+              <strong id="phone-pct">82%</strong>
+              <span id="phone-ml">1,890 / 2,300 ml</span>
+            </div>
+            <div class="phone-pool">
+              <video id="phone-video" class="phone-video" autoplay muted loop playsinline preload="metadata" poster="assets/scene_4_vip.jpg" aria-label="Pip the otter animated preview">
+                <source src="assets/scene_4_vip.mp4" type="video/mp4">
+              </video>
+              <img src="assets/scene_4_vip.jpg" alt="Pip the otter inside the phone app preview" class="phone-poster-fallback" id="phone-fallback-img">
+            </div>
+            <p class="phone-msg" id="phone-msg">“VIP Cool mode! Keep those steady sips coming.”</p>
+            <div class="mood-pills" role="group" aria-label="Try Pip moods">
+              <button type="button" class="mood-pill is-active" data-video="assets/scene_4_vip.mp4" data-poster="assets/scene_4_vip.jpg" data-pct="82%" data-ml="1,890 / 2,300 ml" data-msg="VIP Cool mode! Keep those steady sips coming.">VIP</button>
+              <button type="button" class="mood-pill" data-video="assets/scene_1_coffee.mp4" data-poster="assets/scene_1_coffee.jpg" data-pct="68%" data-ml="1,560 / 2,300 ml" data-msg="Espresso logged at 80% — grab a glass of water next!">Coffee</button>
+              <button type="button" class="mood-pill" data-video="assets/scene_3_zen.mp4" data-poster="assets/scene_3_zen.jpg" data-pct="91%" data-ml="2,100 / 2,300 ml" data-msg="Herbal tea zen mode. Calm &amp; well absorbed.">Zen</button>
+              <button type="button" class="mood-pill" data-video="assets/scene_2_workout.mp4" data-poster="assets/scene_2_workout.jpg" data-pct="100%" data-ml="2,650 / 2,650 ml" data-msg="Workout boost +350 ml complete! Goal reached!">Workout</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 1: Drinks -->
+    <section id="drinks" class="band band-sky">
+      <div class="band-inner">
+        <div class="band-head reveal-up">
+          <span class="eyebrow">12 DRINKS &amp; REAL HYDRATION MATH</span>
+          <h2>Not every cup hydrates equally</h2>
+          <p>Count water, sparkling, tea, coffee, milk, and juice for free — or unlock 6 specialty drinks with AquaPip VIP.</p>
+        </div>
+
+        <div class="drink-cards">
+          <div class="d-card reveal-up">
+            <span class="d-factor">100%</span>
+            <h3>Water &amp; Sparkling</h3>
+            <p>Pure hydration with 1-tap 250 ml and 330 ml defaults.</p>
+          </div>
+          <div class="d-card reveal-up">
+            <span class="d-factor">80% – 90%</span>
+            <h3>Coffee, Tea &amp; Milk</h3>
+            <p>Realistic factors so your morning latte still counts accurately.</p>
+          </div>
+          <div class="d-card d-card-vip reveal-up">
+            <span class="d-factor vip">105% – 115% 👑</span>
+            <h3>Electrolytes &amp; Coconut</h3>
+            <p>Super-hydrators that boost effective intake after workouts.</p>
+          </div>
+          <div class="d-card d-card-vip reveal-up">
+            <span class="d-factor vip">-30% 👑</span>
+            <h3>Alcohol Recovery</h3>
+            <p>Tracks dehydrating drinks honestly so you know how much water to recover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 2: Challenges -->
+    <section id="challenges" class="band">
+      <div class="band-inner">
+        <div class="band-head reveal-up">
+          <span class="eyebrow">CHALLENGES &amp; STREAK SHIELDS</span>
+          <h2>Tiny quests that keep you coming back</h2>
+          <p>Complete mini challenges to earn bonus Pearls and keep your streak alive even on hectic days.</p>
+        </div>
+
+        <div class="quest-grid">
+          <article class="quest-card reveal-up">
+            <img src="assets/otter_jump.webp" alt="Morning Star Pip" width="76" height="76">
+            <div>
+              <span class="quest-reward">+120 Pearls</span>
+              <h3>Morning Star</h3>
+              <p>Log at least 500 ml before 11:00 AM on 3 days.</p>
+            </div>
+          </article>
+
+          <article class="quest-card reveal-up">
+            <img src="assets/otter_zen.webp" alt="Caffeine Detox Pip" width="76" height="76">
+            <div>
+              <span class="quest-reward">+150 Pearls</span>
+              <h3>Caffeine Detox</h3>
+              <p>Meet your daily goal without Coffee, Matcha, or Alcohol on 3 days.</p>
+            </div>
+          </article>
+
+          <article class="quest-card reveal-up">
+            <img src="assets/otter_calm.webp" alt="Pure Aqua Pip" width="76" height="76">
+            <div>
+              <span class="quest-reward">+180 Pearls</span>
+              <h3>Pure Aqua</h3>
+              <p>Log at least 80% pure water on 5 goal-met days.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Bored Otter Club Gallery -->
+    <section id="club" class="band band-warm">
+      <div class="band-inner">
+        <div class="band-head reveal-up">
+          <span class="eyebrow">BORED OTTER CLUB</span>
+          <h2>Collect Pearls. Unlock Pip’s wardrobe.</h2>
+          <p>Mix &amp; match hats, shades, props, and pool worlds — or unlock everything instantly with VIP.</p>
+        </div>
+
+        <div class="scene-video-grid">
+          <figure class="scene-video-card reveal-up">
+            <div class="scene-media">
+              <video class="scene-video" muted loop playsinline preload="metadata" poster="assets/scene_4_vip.jpg" aria-label="VIP Royal Club animated scene">
+                <source src="assets/scene_4_vip.mp4" type="video/mp4">
+              </video>
+              <img src="assets/scene_4_vip.jpg" alt="VIP Royal Crown Pip" class="scene-poster-fallback">
+            </div>
+            <figcaption>
+              <strong>Royal VIP Club</strong>
+              <span>2× Pearls, golden crown, shades &amp; pool worlds</span>
+            </figcaption>
+          </figure>
+
+          <figure class="scene-video-card reveal-up">
+            <div class="scene-media">
+              <video class="scene-video" muted loop playsinline preload="metadata" poster="assets/scene_1_coffee.jpg" aria-label="Coffee and water balance animated scene">
+                <source src="assets/scene_1_coffee.mp4" type="video/mp4">
+              </video>
+              <img src="assets/scene_1_coffee.jpg" alt="Coffee and water Pip" class="scene-poster-fallback">
+            </div>
+            <figcaption>
+              <strong>Coffee &amp; Water Balance</strong>
+              <span>Smart 80% factor keeps morning lattes honest</span>
+            </figcaption>
+          </figure>
+
+          <figure class="scene-video-card reveal-up">
+            <div class="scene-media">
+              <video class="scene-video" muted loop playsinline preload="metadata" poster="assets/scene_3_zen.jpg" aria-label="Zen matcha onsen animated scene">
+                <source src="assets/scene_3_zen.mp4" type="video/mp4">
+              </video>
+              <img src="assets/scene_3_zen.jpg" alt="Zen Matcha Onsen Pip" class="scene-poster-fallback">
+            </div>
+            <figcaption>
+              <strong>Matcha Onsen Zen</strong>
+              <span>Relaxing herbal tea &amp; matcha modes</span>
+            </figcaption>
+          </figure>
+
+          <figure class="scene-video-card reveal-up">
+            <div class="scene-media">
+              <video class="scene-video" muted loop playsinline preload="metadata" poster="assets/scene_2_workout.jpg" aria-label="Workout electrolyte animated scene">
+                <source src="assets/scene_2_workout.mp4" type="video/mp4">
+              </video>
+              <img src="assets/scene_2_workout.jpg" alt="Workout Boost Pip" class="scene-poster-fallback">
+            </div>
+            <figcaption>
+              <strong>Workout &amp; Electrolytes</strong>
+              <span>+350 ml boost &amp; 115% super-hydrators</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="otter-parade">
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_cool.webp" alt="Cool VIP Pip" width="108" height="108">
+            <figcaption>Royal Crown</figcaption>
+          </figure>
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_caffeinated.webp" alt="Caffeinated Pip" width="108" height="108">
+            <figcaption>Espresso Buzz</figcaption>
+          </figure>
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_zen.webp" alt="Zen Pip" width="108" height="108">
+            <figcaption>Matcha Onsen</figcaption>
+          </figure>
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_workout.webp" alt="Workout Pip" width="108" height="108">
+            <figcaption>Gym Boost</figcaption>
+          </figure>
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_sleepy.webp" alt="Sleepy Pip" width="108" height="108">
+            <figcaption>Quiet Hours</figcaption>
+          </figure>
+          <figure class="otter-tile reveal-up">
+            <img src="assets/otter_wave.webp" alt="Waving Pip" width="108" height="108">
+            <figcaption>Welcome!</figcaption>
+          </figure>
+        </div>
+
+        <div class="bottom-cta reveal-up">
+          <a class="store-btn primary" href="https://play.google.com/store/apps/details?id=com.aquapip.hydration" target="_blank" rel="noopener">
+            Start Free with Pip
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 AquaPip · <code>com.aquapip.hydration</code></span>
+      <div class="footer-links">
+        <a href="v1.html">Classic v1</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="v2.js" defer></script>
+</body>
+</html>

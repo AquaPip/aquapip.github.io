@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Water Tracker &amp; Coach: AquaPip</title>
+  <meta name="description" content="Stay hydrated with Pip the otter! 1-tap drink logging, personalized daily goals, smart absorption coaching, and Bored Otter Club rewards.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="#top">
+        <img src="assets/otter_wave.webp" alt="" width="36" height="36" class="brand-icon">
+        <span>AquaPip</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#coach">Coach</a>
+        <a href="#club">Otter Club</a>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#download">Get the App</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Scrollytelling Hero: Left story steps scroll while the right Pool card stays sticky and morphs Pip -->
+    <section class="hero-scrolly">
+      <div class="scrolly-steps">
+        <div class="hero-copy scrolly-step is-current" data-pip-pose="assets/otter_cool.webp" data-pip-pct="42%" data-pip-goal="960 / 2,300 ml" data-pip-water="42" data-pip-quote="Nice steady pace today — keep those sips flowing!">
+          <span class="pill-badge">MEET PIP THE OTTER</span>
+          <h1>Water Tracker &amp; Coach: <span class="accent-text">AquaPip</span></h1>
+          <p class="hero-lead">
+            Turn daily hydration into a calm, rewarding ritual. Log 12 drink types in one tap,
+            follow your hourly absorption score, and dress up Pip as your streak grows.
+          </p>
+          <div class="hero-actions" id="download">
+            <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.aquapip.hydration" target="_blank" rel="noopener">
+              Google Play
+            </a>
+            <a class="btn btn-secondary" href="#features">
+              iOS Coming Soon
+            </a>
+          </div>
+          <div class="hero-trust">
+            <span>12 Drinks &amp; Factors</span>
+            <span>·</span>
+            <span>Health Connect Sync</span>
+            <span>·</span>
+            <span>EN / TR / DE</span>
+          </div>
+        </div>
+
+        <article class="story-step scrolly-step" data-pip-pose="assets/otter_jump.webp" data-pip-pct="58%" data-pip-goal="1,340 / 2,300 ml" data-pip-water="54" data-pip-quote="One tap logs your glass — no menus slowing you down!">
+          <span class="pill-badge">2-SECOND HABIT</span>
+          <h2>Log any glass in one tap</h2>
+          <p>Tap Water, Coffee, Tea, Sparkling, Matcha, or Electrolytes straight from the Today bar with smart default portions.</p>
+        </article>
+
+        <article class="story-step scrolly-step" data-pip-pose="assets/otter_caffeinated.webp" data-pip-pct="72%" data-pip-goal="1,660 / 2,300 ml" data-pip-water="64" data-pip-quote="Coffee counts 80%, electrolytes 115% — realistic hydration math!">
+          <span class="pill-badge">CAFFEINE &amp; ELECTROLYTES</span>
+          <h2>Pip reacts to what you drink</h2>
+          <p>Grab a morning espresso, afternoon matcha, or post-run electrolytes and watch Pip’s mood and energy respond live.</p>
+        </article>
+
+        <article class="story-step scrolly-step" data-pip-pose="assets/otter_zen.webp" data-pip-pct="86%" data-pip-goal="1,980 / 2,300 ml" data-pip-water="74" data-pip-quote="Steady sips beat chugging — your absorption score is 96%!">
+          <span class="pill-badge">HYDRATION COACH</span>
+          <h2>Smart Absorption Coaching</h2>
+          <p>Chugging 1 liter at once wastes water. AquaPip scores your hourly sip pacing and protects your rest with quiet hours.</p>
+        </article>
+
+        <article class="story-step scrolly-step" data-pip-pose="assets/otter_workout.webp" data-pip-pct="100%" data-pip-goal="2,300 / 2,300 ml" data-pip-water="84" data-pip-quote="Goal smashed! +50 Pearls earned for the Bored Otter Club!">
+          <span class="pill-badge">WORKOUT &amp; REWARDS</span>
+          <h2>Earn Pearls &amp; Freeze Shields</h2>
+          <p>Boost your goal on workout or hot-weather days, earn Pearls every glass, and unlock royal hats, shades, and pool worlds.</p>
+        </article>
+      </div>
+
+      <div class="hero-visual">
+        <div class="pool-card">
+          <div class="pool-water" id="hero-pool-water" aria-hidden="true">
+            <div class="wave wave-1"></div>
+            <div class="wave wave-2"></div>
+          </div>
+          <div class="pool-content">
+            <div class="pool-stat">
+              <span class="pool-pct" id="hero-pool-pct">42%</span>
+              <span class="pool-goal" id="hero-pool-goal">960 / 2,300 ml</span>
+            </div>
+            <img src="assets/otter_cool.webp" alt="Pip the otter in the hydration pool" width="220" height="220" class="hero-otter" id="hero-otter-img">
+            <p class="pool-bubble" id="hero-pool-bubble">“Nice steady pace today — keep those sips flowing!”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="section-head reveal-card">
+        <span class="pill-badge">WHY AQUAPIP</span>
+        <h2>Built for the 2-second habit</h2>
+        <p>No cluttered charts or nagging alarms — just fast logging, realistic math, and a living mascot.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="feature-card reveal-card">
+          <img src="assets/otter_jump.webp" alt="Jumping Pip mascot" width="72" height="72" class="card-otter">
+          <h3>1-Tap Quick Drinks</h3>
+          <p>Tap Water, Coffee, Tea, Sparkling, Matcha, or Electrolytes straight from the Today bar with smart default portions.</p>
+        </article>
+
+        <article class="feature-card reveal-card">
+          <img src="assets/otter_workout.webp" alt="Workout Pip mascot" width="72" height="72" class="card-otter">
+          <h3>Personalized Goal &amp; Boosts</h3>
+          <p>Calculated from your weight, gender, and activity level — plus one-tap Workout (+350 ml) and Hot Weather (+250 ml) boosts.</p>
+        </article>
+
+        <article class="feature-card reveal-card">
+          <img src="assets/otter_sleepy.webp" alt="Sleepy Pip mascot" width="72" height="72" class="card-otter">
+          <h3>Quiet-Hours Reminders</h3>
+          <p>Only nudges you when you actually fall behind pace between wake and sleep — never while you rest.</p>
+        </article>
+
+        <article class="feature-card reveal-card">
+          <img src="assets/otter_calm.webp" alt="Calm Pip mascot" width="72" height="72" class="card-otter">
+          <h3>Streak Freeze Shields</h3>
+          <p>Busy day? Pearl-earned Streak Freeze shields bridge missed days so your hard-earned streak stays safe.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Drinks Showcase -->
+    <section id="drinks" class="section section-tinted" data-pip-pose="assets/otter_caffeinated.webp" data-pip-label="12 Drinks" data-pip-quote="Coffee, matcha, electrolytes — every sip is counted accurately!">
+      <div class="section-head reveal-card">
+        <span class="pill-badge">REAL HYDRATION MATH</span>
+        <h2>Every sip counts differently</h2>
+        <p>Electrolytes hydrate better than plain water; coffee counts 80%; alcohol reminds you to recover.</p>
+      </div>
+
+      <div class="drinks-marquee reveal-card">
+        <div class="drink-chip"><strong>Water</strong><span>100% · 250 ml</span></div>
+        <div class="drink-chip"><strong>Sparkling</strong><span>100% · 330 ml</span></div>
+        <div class="drink-chip"><strong>Tea</strong><span>90% · 200 ml</span></div>
+        <div class="drink-chip"><strong>Coffee</strong><span>80% · 150 ml</span></div>
+        <div class="drink-chip"><strong>Milk</strong><span>90% · 200 ml</span></div>
+        <div class="drink-chip"><strong>Juice</strong><span>85% · 200 ml</span></div>
+        <div class="drink-chip pro"><strong>Matcha 👑</strong><span>88% · 200 ml</span></div>
+        <div class="drink-chip pro"><strong>Electrolyte 👑</strong><span>115% · 500 ml</span></div>
+        <div class="drink-chip pro"><strong>Coconut Water 👑</strong><span>105% · 330 ml</span></div>
+        <div class="drink-chip pro"><strong>Herbal Tea 👑</strong><span>95% · 200 ml</span></div>
+        <div class="drink-chip pro"><strong>Smoothie 👑</strong><span>80% · 300 ml</span></div>
+        <div class="drink-chip pro"><strong>Alcohol 👑</strong><span>-30% · 150 ml</span></div>
+      </div>
+    </section>
+
+    <!-- Coach & Moods -->
+    <section id="coach" class="section" data-pip-pose="assets/otter_zen.webp" data-pip-label="Absorption Coach" data-pip-quote="Steady sips beat chugging — your absorption score stays high!">
+      <div class="split-panel reveal-card">
+        <div class="split-text">
+          <span class="pill-badge">HYDRATION COACH</span>
+          <h2>Absorption quality, not just volume</h2>
+          <p>
+            Chugging 1 liter at once doesn’t hydrate like steady sips. AquaPip’s Absorption Coach scores
+            your hourly pacing (0–100%) and breaks down every drink category across your day.
+          </p>
+          <ul class="check-list">
+            <li>Hourly absorption pacing score</li>
+            <li>Daily drink category breakdown</li>
+            <li>Hydration Challenges with Pearl rewards</li>
+            <li>Health Connect &amp; Home Screen Widgets</li>
+          </ul>
+        </div>
+        <div class="mood-trio">
+          <div class="mood-tile">
+            <img src="assets/otter_caffeinated.webp" alt="Caffeinated Pip" width="96" height="96">
+            <span>Caffeinated</span>
+          </div>
+          <div class="mood-tile">
+            <img src="assets/otter_zen.webp" alt="Zen Pip" width="96" height="96">
+            <span>Zen Tea</span>
+          </div>
+          <div class="mood-tile">
+            <img src="assets/otter_yawn.webp" alt="Sleepy Yawn Pip" width="96" height="96">
+            <span>Bedtime</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bored Otter Club -->
+    <section id="club" class="section section-tinted" data-pip-pose="assets/otter_workout.webp" data-pip-label="Bored Otter Club" data-pip-quote="Earn Pearls, unlock outfits &amp; protect your streak with shields!">
+      <div class="cta-banner reveal-card">
+        <img src="assets/otter_cool.webp" alt="VIP Pip the Otter" width="128" height="128" class="cta-otter">
+        <span class="pill-badge">BORED OTTER CLUB</span>
+        <h2>Earn Pearls. Dress Pip. Stay Consistent.</h2>
+        <p>
+          Unlock hats, shades, props, and themed pools by keeping your streak alive — or go VIP for 2× Pearls,
+          all 12 drinks, unlimited reminders, and royal outfits.
+        </p>
+        <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.aquapip.hydration" target="_blank" rel="noopener">
+          Start Free on Google Play
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> AquaPip · <code>com.aquapip.hydration</code></span>
+      <div class="footer-links">
+        <a href="#top">Top</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
